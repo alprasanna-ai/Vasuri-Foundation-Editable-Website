@@ -1,5 +1,5 @@
 /* VASURI FOUNDATION - SHARED WEBSITE STYLES
- * This stylesheet keeps the appearance of the approved website.
+ * This stylesheet keeps the appearance of the  website.
  *
  * Beginner tips:
  *   - To change the site colors, find "MIDNIGHT NAVY & WARM CORAL".
@@ -93,11 +93,11 @@ p{color:var(--muted)}
 .principle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:24px}
 .principle-grid>div{border-top:2px solid var(--border);padding-top:18px}
 .principle-grid h3{font:normal 1.4rem Georgia,serif}
-.narrow{max-width:900px}
+.narrow{max-width:1400px}
 .activity{display:grid;grid-template-columns:150px 1fr;gap:40px;padding:35px 0 45px;border-bottom:1px solid var(--border)}
 .activity:first-child{padding-top:0}
 .activity h2{margin:6px 0 12px}
-.activity p:not(.kicker){max-width:610px}
+.activity p:not(.kicker){max: width 100%;}
 .activity-date{border-left:3px solid var(--orange);padding-left:18px;align-self:start;color:#627886;font-size:12px;letter-spacing:.09em}
 .activity-day{font:normal 2.7rem Georgia,serif;display:block;color:var(--ink);line-height:1.05;margin-bottom:6px}
 .pending{border-color:#d1dce4}
@@ -544,4 +544,26 @@ a:focus-visible,button:focus-visible {outline:3px solid #f4a885;outline-offset:4
   .header-inner{min-height:94px!important;padding-block:4px!important}
 
 }
+
+
+/* Compact blue page banners */
+
+.page-intro {
+    padding-top: 25px !important;
+    padding-bottom: 25px !important;
+}
+
+/* Reduce spacing between heading and description */
+.page-intro h1 {
+    margin-bottom: 15px !important;
+}
+
+/* Mobile layout */
+@media (max-width: 680px) {
+    .page-intro {
+        padding-top: 20px !important;
+        padding-bottom: 20px !important;
+    }
+}
+
 
