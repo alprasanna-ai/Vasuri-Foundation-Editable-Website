@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<path d="M8 17 L28 53" fill="none" stroke="#07545A" stroke-width="10" stroke-linecap="round"/>
+<path d="M28 53 L48 17" fill="none" stroke="#429E9F" stroke-width="10" stroke-linecap="round"/>
+<circle cx="28" cy="8" r="5.8" fill="#E7A638"/>
+<text x="43" y="59" font-size="15" font-weight="700" font-family="Arial,Helvetica,sans-serif" fill="#E7A638">f</text>
+</svg>

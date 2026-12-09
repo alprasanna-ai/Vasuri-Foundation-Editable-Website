@@ -1,0 +1,245 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width,initial-scale=1" name="viewport" />
+    <meta content="#102d44" name="theme-color" />
+    <meta
+      content="Vasuri Foundation, a family-led initiative started by Vasam Surender."
+      name="description"
+    />
+    <title>Our Initiatives | Vasuri Foundation</title>
+    <link href="style.css" rel="stylesheet" />
+    <link href="assets/favicon.png" rel="icon" type="image/png" />
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        document.querySelectorAll("details.mobile-nav a").forEach((a) =>
+          a.addEventListener("click", () => {
+            let d = a.closest("details");
+            if (d) d.open = false;
+          }),
+        );
+        document.querySelectorAll(".demo-form").forEach((f) =>
+          f.addEventListener("submit", (e) => {
+            e.preventDefault();
+            let st = f.querySelector(".form-status");
+            if (st)
+              st.textContent =
+                "This is a preview. No information was submitted.";
+          }),
+        );
+        let b = document.querySelector("[data-volunteer]");
+        if (b)
+          b.addEventListener("click", () => {
+            let s = document.getElementById("interestType");
+            if (s) s.value = "Volunteering";
+          });
+        const lightbox = document.querySelector(".lightbox");
+        if (lightbox) {
+          document
+            .querySelectorAll(".photo-card img,.press-figure img")
+            .forEach((img) =>
+              img.addEventListener("click", () => {
+                lightbox.querySelector("img").src = img.src;
+                lightbox.classList.add("open");
+              }),
+            );
+          lightbox
+            .querySelector("button")
+            .addEventListener("click", () => lightbox.classList.remove("open"));
+          lightbox.addEventListener("click", (e) => {
+            if (e.target === lightbox) lightbox.classList.remove("open");
+          });
+          document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape") lightbox.classList.remove("open");
+          });
+        }
+      });
+    </script>
+  </head>
+  <body>
+    <div class="topstrip">Sheikhpet · Hyderabad · Telangana</div>
+    <header class="site-header">
+      <div class="container headinner">
+        <a aria-label="Vasuri Foundation Home" href="index.html"
+          ><img
+            alt="Vasuri Foundation — Together, We Make a Difference"
+            class="logo"
+            src="assets/vasuri-logo-transparent.png"
+        /></a>
+        <nav aria-label="Main navigation" class="nav" id="navigation">
+          <a href="index.html">Home</a
+          ><a aria-current="page" class="active" href="initiatives.html"
+            >Our Initiatives</a
+          ><a href="news-stories.html">News &amp; Stories</a
+          ><a href="get-involved.html#contact">Contact Us</a
+          ><a class="nav-support" href="get-involved.html">Support</a>
+        </nav>
+        <details class="mobile-nav">
+          <summary>Menu</summary>
+          <div class="mobile-menu">
+            <a href="index.html">Home</a
+            ><a aria-current="page" href="initiatives.html">Our Initiatives</a
+            ><a href="news-stories.html">News &amp; Stories</a
+            ><a href="get-involved.html#contact">Contact Us</a
+            ><a class="nav-support" href="get-involved.html">Support</a>
+          </div>
+        </details>
+      </div>
+    </header>
+    <main id="main">
+      <section class="view" data-title="Our Initiatives" id="initiatives">
+        <div class="banner">
+          <div class="container">
+            <p class="eyebrow">OUR WORK</p>
+            <h1>Our Initiatives</h1>
+            <p>
+              What we focus on, followed by a timeline of activities and
+              support.
+            </p>
+          </div>
+        </div>
+        <section class="section alt">
+          <div class="container">
+            <p class="eyebrow">AREAS OF SUPPORT</p>
+            <div class="section-heading">
+              <h2>Where we hope to make a difference.</h2>
+              <p>
+                Education, essential local needs and meaningful assistance form
+                the foundation of this family-led effort.
+              </p>
+            </div>
+            <div class="focus-grid">
+              <article class="focus-card">
+                <span class="num">01 / EDUCATION</span>
+                <h3>Student &amp; School Support</h3>
+                <p>
+                  Contributing toward students’ educational needs and
+                  improvements to school facilities where support can help.
+                </p>
+              </article>
+              <article class="focus-card">
+                <span class="num">02 / LOCAL NEEDS</span>
+                <h3>Village Development</h3>
+                <p>
+                  Supporting selected local initiatives and shared spaces,
+                  including work connected to the village temple.
+                </p>
+              </article>
+              <article class="focus-card">
+                <span class="num">03 / PERSONAL ASSISTANCE</span>
+                <h3>Helping Families</h3>
+                <p>
+                  Offering practical assistance to individuals or families
+                  facing difficulties, within the foundation’s means.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section class="section">
+          <div class="container">
+            <p class="eyebrow">WORK IN REVIEW</p>
+            <h2>A timeline of our activities.</h2>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="time"><b>22</b>Apr 2026</div>
+                <div class="dot"></div>
+                <div class="timeline-content">
+                  <p class="eyebrow">TEMPLE CONSTRUCTION</p>
+                  <h3>Temple Construction</h3>
+                  <p>
+                    Activity connected to the Pochammathalli Temple construction
+                    effort. Further details of the work and contribution can be
+                    added after confirmation.
+                  </p>
+                </div>
+              </article>
+              <article class="timeline-item">
+                <div class="time"><b>04</b>Aug 2024</div>
+                <div class="dot"></div>
+                <div class="timeline-content">
+                  <p class="eyebrow">EDUCATION SUPPORT</p>
+                  <h3>A Helping Hand for Education</h3>
+                  <p>
+                    Support for educational needs, reflecting the foundation’s
+                    commitment to helping students continue their learning. The
+                    details of this particular contribution can be added once
+                    verified.
+                  </p>
+                  <p class="note">
+                    Date displayed from the latest local preview; please confirm
+                    before publishing.
+                  </p>
+                </div>
+              </article>
+              <article class="timeline-item">
+                <div class="time"><b>—</b>Date pending</div>
+                <div class="dot"></div>
+                <div class="timeline-content">
+                  <p class="eyebrow">COMMUNITY ASSISTANCE</p>
+                  <h3>Practical Help When Needed</h3>
+                  <p>
+                    Assistance toward families facing difficulty, including an
+                    initiative covered in the foundation’s original Praja Jyothi
+                    newspaper clipping. Details and dates for individual
+                    activities will be added after verification.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="index.html"
+              ><img
+                alt="Vasuri Foundation logo"
+                class="footer-logo"
+                src="assets/vasuri-logo-transparent.png"
+            /></a>
+            <p>
+              A family-led initiative rooted in service, with its first efforts
+              centered on Sangam Kothagudem.
+            </p>
+          </div>
+          <div>
+            <h3>EXPLORE</h3>
+            <a href="index.html">Home</a
+            ><a href="initiatives.html">Our Initiatives</a
+            ><a href="news-stories.html">News &amp; Stories</a
+            ><a href="get-involved.html">Support</a>
+          </div>
+          <div>
+            <h3>CONNECT</h3>
+            <a href="get-involved.html#interest">Join or Volunteer</a
+            ><a href="get-involved.html#dd-support">DD Support Information</a
+            ><a href="get-involved.html#contact">Contact Us</a>
+            <p>Sheikhpet · Hyderabad · Telangana</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Vasuri Foundation · Design preview</span
+          ><span
+            >Forms and support details are placeholders, not live
+            services.</span
+          >
+        </div>
+      </div>
+    </footer>
+    <div
+      aria-label="Photo viewer"
+      aria-modal="true"
+      class="lightbox"
+      role="dialog"
+    >
+      <button aria-label="Close photo viewer" type="button">×</button
+      ><img alt="Expanded foundation photo" src="" />
+    </div>
+  </body>
+</html>
